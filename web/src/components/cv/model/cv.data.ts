@@ -276,6 +276,12 @@ export const PORTFOLIO_ITEMS: PortfolioData[] = [
     alt: 'android',
     mode: 'spa',
   },
+  {
+    href: 'https://movies.rivierenathan.fr',
+    imageSrc: '/images/movies.png',
+    alt: 'movies',
+    mode: 'legacy',
+  },
 ]
 
 // -----------------------------------------------------------------------------
