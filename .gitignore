@@ -1,0 +1,15 @@
+# API
+api/node_modules/
+api/dist/
+api/.env
+
+# Web
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+
+# OS / tooling
+.DS_Store
+Thumbs.db
+.vscode/

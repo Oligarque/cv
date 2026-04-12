@@ -1,0 +1,71 @@
+.android-page {
+  min-height: 100vh;
+  background: #d82c2e;
+  color: #fff;
+  padding-bottom: 2rem;
+}
+
+.android-header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+.android-header h1 {
+  text-transform: uppercase;
+  margin-bottom: 0.7rem;
+}
+
+.android-page .back-link {
+  color: #fff;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.android-grid {
+  width: min(1100px, 100% - 2rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.android-card {
+  background: #7fffd4;
+  border: 2px solid yellow;
+  color: #222;
+  text-align: center;
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+.android-card .img-thumbnail {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  filter: grayscale(100%);
+  transition: filter 0.25s ease;
+  border-radius: 8px;
+}
+
+.android-card .img-thumbnail:hover {
+  filter: grayscale(0%);
+}
+
+.android-card h2 {
+  margin: 0.9rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+.android-card p {
+  min-height: 70px;
+}
+
+.android-card .download-btn {
+  display: inline-block;
+  margin-top: 0.7rem;
+  background: #d82c2e;
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+}

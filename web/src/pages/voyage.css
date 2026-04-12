@@ -1,0 +1,202 @@
+.voyage-page {
+  font-family: Arial, sans-serif;
+  color: #444;
+}
+
+.voyage-page * {
+  box-sizing: border-box;
+}
+
+.voyage-page .wrapper {
+  width: min(960px, 100% - 2rem);
+  margin: 0 auto;
+}
+
+.voyage-page .clear {
+  clear: both;
+}
+
+.voyage-page ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.voyage-page a {
+  text-decoration: none;
+  color: #444;
+}
+
+.voyage-page header {
+  min-height: 120px;
+  padding: 1.5rem 0;
+}
+
+.voyage-page header .wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.voyage-page h1 {
+  font-size: 2.4rem;
+  margin: 0;
+}
+
+.voyage-page .orange {
+  color: #ff7a00;
+}
+
+.voyage-page nav ul {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  text-transform: uppercase;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.voyage-page #main-image {
+  min-height: 520px;
+  background: url('/projects/voyage/images/main.jpg') center/cover no-repeat;
+  display: grid;
+  place-items: center;
+}
+
+.voyage-page #main-image h2 {
+  text-transform: uppercase;
+  text-align: center;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  margin: 0 0 1.5rem;
+}
+
+.voyage-page .button-1,
+.voyage-page .button-2,
+.voyage-page .button-3 {
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #ff7a00;
+  color: #fff;
+}
+
+.voyage-page .button-1 {
+  display: inline-block;
+  padding: 0.85rem 1.4rem;
+  font-size: 1.1rem;
+}
+
+.voyage-page .button-1:hover,
+.voyage-page .button-2:hover,
+.voyage-page .button-3:hover {
+  background: #02b8dd;
+  color: #fff;
+}
+
+.voyage-page #steps {
+  padding: 4rem 0;
+}
+
+.voyage-page #steps ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.voyage-page #steps li {
+  text-align: center;
+  padding-top: 5.5rem;
+  background-size: 70px;
+  background-repeat: no-repeat;
+  background-position: top center;
+}
+
+.voyage-page #step-1 {
+  background-image: url('/projects/voyage/images/steps-icon-1.png');
+}
+
+.voyage-page #step-2 {
+  background-image: url('/projects/voyage/images/steps-icon-2.png');
+}
+
+.voyage-page #step-3 {
+  background-image: url('/projects/voyage/images/steps-icon-3.png');
+}
+
+.voyage-page #possibilities {
+  background: #efefef;
+  padding: 4rem 0;
+}
+
+.voyage-page .possibilities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.voyage-page article {
+  min-height: 270px;
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.voyage-page .overlay {
+  width: min(220px, 100%);
+  background: rgba(255, 255, 255, 0.94);
+  padding: 1.25rem;
+  min-height: 100%;
+}
+
+.voyage-page .button-2 {
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.4rem 0.8rem;
+}
+
+.voyage-page #contact {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.voyage-page .contact-wrap h3 {
+  width: min(400px, 100%);
+  margin: 0 auto 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #02b8dd;
+  text-transform: uppercase;
+}
+
+.voyage-page form {
+  margin-top: 1.8rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.voyage-page input[type='text'] {
+  border: 2px solid #ddd;
+  border-radius: 3px;
+  padding: 0.55rem 0.7rem;
+}
+
+.voyage-page .button-3 {
+  padding: 0.55rem 1rem;
+}
+
+.voyage-page footer {
+  background: #222;
+  color: #ddd;
+  padding: 1.8rem 0;
+  text-align: center;
+}
+
+.voyage-page footer h1,
+.voyage-page footer .copyright {
+  color: #ddd;
+}
