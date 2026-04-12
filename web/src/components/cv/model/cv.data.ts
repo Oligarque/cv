@@ -277,7 +277,7 @@ export const PORTFOLIO_ITEMS: PortfolioData[] = [
     mode: 'spa',
   },
   {
-    href: 'https://movies.rivierenathan.fr',
+    href: 'https://movies.rivierenathan.fr/demo',
     imageSrc: '/images/movies.png',
     alt: 'movies',
     mode: 'legacy',
